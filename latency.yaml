@@ -86,42 +86,6 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇺🇸US_703|497KB/s
-  type: hysteria
-  server: 38.6.222.132
-  port: 11008
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
-- name: 🇺🇸 机场推荐:dafei.de 美国 81
-  type: hysteria
-  server: 38.6.222.131
-  port: 11008
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
-- name: 🇺🇸 机场推荐:dafei.de 美国 97
-  type: hysteria
-  server: 198.200.57.142
-  port: 22335
-  udp: true
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
 - name: 🇫🇷FR_17|705KB/s|P002-260618
   type: hysteria
   server: 163.172.117.163
@@ -205,6 +169,40 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
+- name: 🇩🇪 Germany 03
+  type: hysteria2
+  server: 135.126.21.107
+  port: 443
+  udp: true
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  sni: de2-balance.rezproffx.ru
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇳🇱 Netherlands 28
+  type: hysteria2
+  server: 192.142.55.228
+  port: 10545
+  udp: true
+  password: 8d70435f-55c2-4ca6-90ad-f107073575a8
+  sni: res.d3x7.biz
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 0128
+  type: hysteria2
+  server: 209.9.200.168
+  port: 443
+  udp: true
+  password: 11e29c39-b17f-48f9-ade5-0bf4525fff5a
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -218,9 +216,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -228,6 +223,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -240,9 +238,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -250,6 +245,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -263,9 +261,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -273,6 +268,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -286,9 +284,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -296,6 +291,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -309,9 +307,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -319,6 +314,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -332,9 +330,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -342,6 +337,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -354,9 +352,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -364,6 +359,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: 📲 电报信息
   type: select
   proxies:
@@ -376,9 +374,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -386,6 +381,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -399,9 +397,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -409,6 +404,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -421,9 +419,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -431,6 +426,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -442,9 +440,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -452,6 +447,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -464,9 +462,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -474,6 +469,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -487,9 +485,6 @@ proxy-groups:
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
-  - 🇺🇸US_703|497KB/s
-  - 🇺🇸 机场推荐:dafei.de 美国 81
-  - 🇺🇸 机场推荐:dafei.de 美国 97
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 04
   - 🇩🇪 Germany 02
@@ -497,6 +492,9 @@ proxy-groups:
   - 🇭🇰 Hong Kong 15
   - 🇺🇸 United States, Berwyn Heights | [BL]
   - '0011 | 🇦🇪 United Arab Emirates | [287ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany 03
+  - 🇳🇱 Netherlands 28
+  - 0128
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
