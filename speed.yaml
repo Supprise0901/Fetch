@@ -5,6 +5,28 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
+- name: 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  type: hysteria2
+  server: 178.17.58.55
+  port: 443
+  udp: true
+  password: M2NbFywBXjS9Ova8SgqRrQkp
+  sni: de-tg.fastlanehosting.ru
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  type: hysteria2
+  server: de-tg.fastlanehosting.ru
+  port: 443
+  udp: true
+  password: M2NbFywBXjS9Ova8SgqRrQkp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 - name: 🇫🇷 France - Paris | 62.210.124.132:24667
   type: hysteria
   server: 62.210.124.132
@@ -100,17 +122,6 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: Бесплатный 2
-  type: hysteria2
-  server: 31.59.74.181
-  port: 30443
-  udp: true
-  password: ac2079f1-483e-42f1-93ae-4bc05e2937cc
-  sni: static60.klangdepot.bid
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
 - name: Бесплатный 3
   type: hysteria2
   server: 48.102.214.173
@@ -122,48 +133,38 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: Бесплатный 6
+- name: Бесплатный 4
   type: hysteria2
-  server: 31.59.74.181
-  port: 31443
-  udp: true
-  password: 0beec9ba-b59c-506d-ab9f-6a408cbc8972
-  sni: tia.kunisosi.bid
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇺🇸 United States 01
-  type: hysteria2
-  server: fanvpn.634570.xyz
-  port: 34567
-  udp: true
-  password: fanvpn.net
-  sni: fanvpn.634570.xyz
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: Sword-saint69 390
-  type: hysteria2
-  server: edge-03.wt419.site
+  server: 94.249.225.71
   port: 443
   udp: true
-  password: ogar20beqibd79zh
-  sni: edge-03.wt419.site
+  password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
+  sni: nl2.nuvoryxdata.com
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇹🇼
+  type: hysteria2
+  server: 69.8.139.88
+  port: 32443
+  udp: true
+  password: 528960151dfb61782dc3b2181dbf572340df6fd233c2a143
+  sni: tw.cyh777.top
   alpn:
   - h3
   up: 10 Mbps
   down: 100 Mbps
   obfs: salamander
-  obfs-password: g458z60rdtrfkpsn
+  obfs-password: 88cf97ba4f9d4f05f51eda4b551424c7
 proxy-groups:
 - name: 🔰 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - 🎯 全球直连
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -172,16 +173,16 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -190,17 +191,17 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: 🎥 NETFLIX
   type: select
   proxies:
   - 🔰 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -209,17 +210,17 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: ⛔️ 广告拦截
   type: select
   proxies:
   - 🛑 全球拦截
   - 🎯 全球直连
   - 🔰 节点选择
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -228,17 +229,17 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: 🚫 运营劫持
   type: select
   proxies:
   - 🛑 全球拦截
   - 🎯 全球直连
   - 🔰 节点选择
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -247,17 +248,17 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: 🌍 国外媒体
   type: select
   proxies:
   - 🔰 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -266,16 +267,16 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: 🌏 国内媒体
   type: select
   proxies:
   - 🎯 全球直连
   - 🔰 节点选择
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -284,16 +285,16 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: 📲 电报信息
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -302,17 +303,17 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: 🍎 苹果服务
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -321,16 +322,16 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - 🔰 节点选择
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -339,15 +340,15 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: 🎯 全球直连
   type: select
   proxies:
   - DIRECT
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -356,16 +357,16 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: 🛑 全球拦截
   type: select
   proxies:
   - REJECT
   - DIRECT
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -374,17 +375,17 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 - name: 🐟 漏网之鱼
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
@@ -393,11 +394,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - Sword-saint69 288
   - 🇺🇸 United States, Berwyn Heights | [BL]
-  - Бесплатный 2
   - Бесплатный 3
-  - Бесплатный 6
-  - 🇺🇸 United States 01
-  - Sword-saint69 390
+  - Бесплатный 4
+  - 🇹🇼
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
