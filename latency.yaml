@@ -98,18 +98,6 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇺🇸 United States, Berwyn Heights | [BL]
-  type: hysteria2
-  server: 37.123.193.151
-  port: 4942
-  udp: true
-  password: 9263c76e
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
 - name: 🇭🇰 Hong Kong 02
   type: hysteria2
   server: 23.141.172.229
@@ -122,13 +110,46 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: '@V2ray_Collector 26'
+- name: 🇭🇰 Hong Kong 28
   type: hysteria2
-  server: e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com
+  server: quick.634570.xyz
+  port: 34567
+  udp: true
+  password: alvin9999.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇩🇪 Germany 01
+  type: hysteria2
+  server: 135.126.21.107
   port: 443
   udp: true
-  password: f7d95364-607b-11ee-93af-f23c91369f2d
-  sni: e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  sni: de2-balance.rezproffx.ru
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇩🇪 Germany 35
+  type: hysteria2
+  server: 128.254.186.113
+  port: 13337
+  udp: true
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇺🇸 5
+  type: hysteria2
+  server: 191.217.216.188
+  port: 443
+  udp: true
+  password: ee77291e-68c9-4eb8-8da0-53fe8350077d
+  sni: hynl.video-convert.pro
   alpn:
   - h3
   up: 10 Mbps
@@ -147,9 +168,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -163,9 +186,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -180,9 +205,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -197,9 +224,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -214,9 +243,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -231,9 +262,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -247,9 +280,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: 📲 电报信息
   type: select
   proxies:
@@ -263,9 +298,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -280,9 +317,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -296,9 +335,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -311,9 +352,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -327,9 +370,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -344,9 +389,11 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇺🇸 United States, Berwyn Heights | [BL]
   - 🇭🇰 Hong Kong 02
-  - '@V2ray_Collector 26'
+  - 🇭🇰 Hong Kong 28
+  - 🇩🇪 Germany 01
+  - 🇩🇪 Germany 35
+  - 🇺🇸 5
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
