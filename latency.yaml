@@ -75,28 +75,6 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇩🇪 Germany 43
-  type: hysteria2
-  server: 31.77.142.22
-  port: 443
-  udp: true
-  password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
-  sni: footerbalance.lucheeebezlimitnoekino.stream
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇳🇱 Netherlands 14
-  type: hysteria2
-  server: 193.233.127.209
-  port: 443
-  udp: true
-  password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
-  sni: trendslate.nem-osh-rkp.net
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
 - name: '0015'
   type: hysteria
   server: 62.210.70.191
@@ -132,17 +110,6 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 🇷🇺 @happ_tmn 3
-  type: hysteria2
-  server: 171.22.138.6
-  port: 8450
-  udp: true
-  password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
-  sni: 171-22-138-6.sslip.io
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
 - name: 🇷🇺 @happ_tmn 6
   type: hysteria2
   server: 171.22.138.6
@@ -150,6 +117,61 @@ proxies:
   udp: true
   password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
   sni: 171-22-138-6.sslip.io
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇭🇰 Hong Kong 177
+  type: hysteria2
+  server: 23.141.172.229
+  port: 50541
+  udp: true
+  password: ePPsH1bMFD
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇷🇺 @happ_tmn
+  type: hysteria2
+  server: 171.22.138.3
+  port: 8451
+  udp: true
+  password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
+  sni: 171-22-138-3.sslip.io
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇷🇺 @happ_tmn 8
+  type: hysteria2
+  server: 171.22.138.4
+  port: 8445
+  udp: true
+  password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
+  sni: 171-22-138-4.sslip.io
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇷🇺 @happ_tmn 10
+  type: hysteria2
+  server: 171.22.138.6
+  port: 8448
+  udp: true
+  password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
+  sni: 171-22-138-6.sslip.io
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇷🇺 @happ_tmn 12
+  type: hysteria2
+  server: 171.22.138.4
+  port: 8449
+  udp: true
+  password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
+  sni: 171-22-138-4.sslip.io
   alpn:
   - h3
   up: 10 Mbps
@@ -166,13 +188,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -184,13 +208,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -203,13 +229,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -222,13 +250,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -241,13 +271,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -260,13 +292,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -278,13 +312,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: 📲 电报信息
   type: select
   proxies:
@@ -296,13 +332,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -315,13 +353,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -333,13 +373,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -350,13 +392,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -368,13 +412,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -387,13 +433,15 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
-  - 🇩🇪 Germany 43
-  - 🇳🇱 Netherlands 14
   - '0015'
   - '0063'
   - 🇷🇺 @happ_tmn 2
-  - 🇷🇺 @happ_tmn 3
   - 🇷🇺 @happ_tmn 6
+  - 🇭🇰 Hong Kong 177
+  - 🇷🇺 @happ_tmn
+  - 🇷🇺 @happ_tmn 8
+  - 🇷🇺 @happ_tmn 10
+  - 🇷🇺 @happ_tmn 12
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
