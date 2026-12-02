@@ -108,17 +108,30 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: DE
-  type: hysteria2
-  server: hauloffset.dramatorg.net
-  port: 443
+- name: '0015'
+  type: hysteria
+  server: 62.210.70.191
+  port: 24667
   udp: true
-  password: b1490307-d693-4392-8f32-a3f7cc139202
-  sni: hauloffset.dramatorg.net
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
   alpn:
   - h3
-  up: 10 Mbps
-  down: 100 Mbps
+  up: 11 Mbps
+  down: 55 Mbps
+- name: '0063'
+  type: hysteria
+  server: 62.210.28.175
+  port: 24667
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -134,7 +147,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -149,7 +163,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -165,7 +180,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -181,7 +197,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -197,7 +214,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -213,7 +231,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -228,7 +247,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: 📲 电报信息
   type: select
   proxies:
@@ -243,7 +263,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -259,7 +280,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -274,7 +296,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -288,7 +311,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -303,7 +327,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -319,7 +344,8 @@ proxy-groups:
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
   - 🇬🇧
-  - DE
+  - '0015'
+  - '0063'
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
