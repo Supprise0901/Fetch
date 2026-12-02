@@ -97,17 +97,6 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 🇬🇧
-  type: hysteria2
-  server: 152.234.218.196
-  port: 443
-  udp: true
-  password: fbc6b9d3-92fe-4937-9e73-5a9a75263a9c
-  sni: media.embrofree.org
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
 - name: '0015'
   type: hysteria
   server: 62.210.70.191
@@ -132,6 +121,39 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
+- name: 🇷🇺 @happ_tmn 2
+  type: hysteria2
+  server: 171.22.138.4
+  port: 8452
+  udp: true
+  password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
+  sni: 171-22-138-4.sslip.io
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇷🇺 @happ_tmn 3
+  type: hysteria2
+  server: 171.22.138.6
+  port: 8450
+  udp: true
+  password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
+  sni: 171-22-138-6.sslip.io
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇷🇺 @happ_tmn 6
+  type: hysteria2
+  server: 171.22.138.6
+  port: 8443
+  udp: true
+  password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
+  sni: 171-22-138-6.sslip.io
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -146,9 +168,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -162,9 +186,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -179,9 +205,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -196,9 +224,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -213,9 +243,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -230,9 +262,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -246,9 +280,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: 📲 电报信息
   type: select
   proxies:
@@ -262,9 +298,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -279,9 +317,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -295,9 +335,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -310,9 +352,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -326,9 +370,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -343,9 +389,11 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇩🇪 Germany 43
   - 🇳🇱 Netherlands 14
-  - 🇬🇧
   - '0015'
   - '0063'
+  - 🇷🇺 @happ_tmn 2
+  - 🇷🇺 @happ_tmn 3
+  - 🇷🇺 @happ_tmn 6
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
