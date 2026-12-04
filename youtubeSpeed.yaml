@@ -5,6 +5,18 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
+- name: Notorgames_0 12
+  type: hysteria2
+  server: 37.123.193.151
+  port: 4942
+  udp: true
+  password: 9263c76e
+  sni: www.bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 - name: 🇺🇸 机场推荐:dafei.de 美国 62
   type: hysteria
   server: 198.200.57.142
@@ -29,6 +41,18 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
+- name: 🇫🇮 Finland 01
+  type: hysteria2
+  server: 92.242.165.40
+  port: 8443
+  udp: true
+  password: 2f0fccb6-4a86-4d9f-9e03-a2dfee6ed7f5
+  sni: speedtestmark.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 - name: 🇫🇷 France - Paris | 62.210.124.132:24667
   type: hysteria
   server: 62.210.124.132
@@ -41,10 +65,34 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇫🇷 机场推荐:dafei.de 法国 13
+- name: Sword-saint69 453
+  type: hysteria2
+  server: 13.143.137.21
+  port: 17181
+  udp: true
+  password: FmoplBoHE6V4ecQNLuvjAOpsNUQGt26_
+  sni: birch64.gazette.help
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇺🇸 United States - San Jose | 137.175.82.41:20022
   type: hysteria
-  server: 62.210.28.175
-  port: 24667
+  server: 137.175.82.41
+  port: 20022
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 57
+  type: hysteria
+  server: 137.175.82.44
+  port: 20022
   udp: true
   auth-str: dongtaiwang.com
   sni: bing.com
@@ -65,192 +113,194 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
-- name: 🇺🇸 机场推荐:dafei.de 美国 57
-  type: hysteria
-  server: 137.175.82.44
-  port: 20022
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
-- name: 🇺🇸 United States - San Jose | 137.175.82.41:20022
-  type: hysteria
-  server: 137.175.82.41
-  port: 20022
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - 🎯 全球直连
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: 🎥 NETFLIX
   type: select
   proxies:
   - 🔰 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: ⛔️ 广告拦截
   type: select
   proxies:
   - 🛑 全球拦截
   - 🎯 全球直连
   - 🔰 节点选择
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: 🚫 运营劫持
   type: select
   proxies:
   - 🛑 全球拦截
   - 🎯 全球直连
   - 🔰 节点选择
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: 🌍 国外媒体
   type: select
   proxies:
   - 🔰 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: 🌏 国内媒体
   type: select
   proxies:
   - 🎯 全球直连
   - 🔰 节点选择
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: 📲 电报信息
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: 🍎 苹果服务
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - 🔰 节点选择
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: 🎯 全球直连
   type: select
   proxies:
   - DIRECT
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: 🛑 全球拦截
   type: select
   proxies:
   - REJECT
   - DIRECT
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 - name: 🐟 漏网之鱼
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
+  - Notorgames_0 12
   - 🇺🇸 机场推荐:dafei.de 美国 62
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇫🇮 Finland 01
   - 🇫🇷 France - Paris | 62.210.124.132:24667
-  - 🇫🇷 机场推荐:dafei.de 法国 13
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - Sword-saint69 453
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve

@@ -27,18 +27,6 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 🇫🇷 France - Paris | 62.210.124.132:24667
-  type: hysteria
-  server: 62.210.124.132
-  port: 24667
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
 - name: 🇺🇸 United States - San Jose | 137.175.82.41:20022
   type: hysteria
   server: 137.175.82.41
@@ -99,18 +87,42 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇫🇷 机场推荐:dafei.de 法国 13
-  type: hysteria
-  server: 62.210.28.175
-  port: 24667
+- name: 🇫🇮 Finland 01
+  type: hysteria2
+  server: 92.242.165.40
+  port: 8443
   udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
+  password: 2f0fccb6-4a86-4d9f-9e03-a2dfee6ed7f5
+  sni: speedtestmark.com
   skip-cert-verify: true
   alpn:
   - h3
-  up: 11 Mbps
-  down: 55 Mbps
+  up: 10 Mbps
+  down: 100 Mbps
+- name: Notorgames_0 12
+  type: hysteria2
+  server: 37.123.193.151
+  port: 4942
+  udp: true
+  password: 9263c76e
+  sni: www.bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: Sword-saint69 453
+  type: hysteria2
+  server: 13.143.137.21
+  port: 17181
+  udp: true
+  password: FmoplBoHE6V4ecQNLuvjAOpsNUQGt26_
+  sni: birch64.gazette.help
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -119,13 +131,14 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -133,13 +146,14 @@ proxy-groups:
   proxies:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -148,13 +162,14 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -163,13 +178,14 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -178,13 +194,14 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -193,13 +210,14 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -207,13 +225,14 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: 📲 电报信息
   type: select
   proxies:
@@ -221,13 +240,14 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -236,13 +256,14 @@ proxy-groups:
   - ♻️ 自动选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -250,26 +271,28 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: 🎯 全球直连
   type: select
   proxies:
   - DIRECT
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -277,13 +300,14 @@ proxy-groups:
   - DIRECT
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -292,13 +316,14 @@ proxy-groups:
   - ♻️ 自动选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇫🇷 France - Paris | 62.210.124.132:24667
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 62
-  - 🇫🇷 机场推荐:dafei.de 法国 13
+  - 🇫🇮 Finland 01
+  - Notorgames_0 12
+  - Sword-saint69 453
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
