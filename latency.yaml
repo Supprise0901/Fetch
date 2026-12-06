@@ -98,50 +98,6 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 🇺🇸 United States 11
-  type: hysteria2
-  server: 48.102.142.245
-  port: 443
-  udp: true
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: fi-reserv.alderfield.apruxdomain.xyz
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 𔒰‎ ＳＥＧＡＲＯ 9
-  type: hysteria2
-  server: 31.58.118.183
-  port: 443
-  udp: true
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: dc1.evilnet.lat
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇩🇪 2
-  type: hysteria2
-  server: dc1.evilnet.lat
-  port: 443
-  udp: true
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: dc1.evilnet.lat
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇩🇪 3
-  type: hysteria2
-  server: de.alderfield.apruxdomain.xyz
-  port: 443
-  udp: true
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: de.alderfield.apruxdomain.xyz
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
 - name: 0089
   type: hysteria
   server: 62.210.70.191
@@ -154,29 +110,29 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇫🇮 @happ_tmn
+- name: 🇭🇰 Hong Kong 01
   type: hysteria2
-  server: 138.124.241.81
-  port: 443
+  server: 23.141.172.229
+  port: 50541
   udp: true
-  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
-  sni: media.embrofree.org
+  password: ePPsH1bMFD
+  sni: is1-ssl.mzstatic.com
+  skip-cert-verify: true
   alpn:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
-  type: hysteria
-  server: 62.210.28.175
-  port: 24667
+- name: 🇩🇪 Germany 37
+  type: hysteria2
+  server: 2.27.41.111
+  port: 443
   udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: de.alderfield.apruxdomain.xyz
   alpn:
   - h3
-  up: 11 Mbps
-  down: 55 Mbps
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -191,13 +147,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -211,13 +163,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -232,13 +180,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -253,13 +197,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -274,13 +214,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -295,13 +231,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -315,13 +247,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: 📲 电报信息
   type: select
   proxies:
@@ -335,13 +263,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -356,13 +280,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -376,13 +296,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -395,13 +311,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -415,13 +327,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -436,13 +344,9 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇩🇪
-  - 🇺🇸 United States 11
-  - 𔒰‎ ＳＥＧＡＲＯ 9
-  - 🇩🇪 2
-  - 🇩🇪 3
   - 0089
-  - 🇫🇮 @happ_tmn
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
+  - 🇭🇰 Hong Kong 01
+  - 🇩🇪 Germany 37
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
