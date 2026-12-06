@@ -87,52 +87,6 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇩🇪
-  type: hysteria2
-  server: 177.3.221.167
-  port: 443
-  udp: true
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: de-reserv.alderfield.apruxdomain.xyz
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 0089
-  type: hysteria
-  server: 62.210.70.191
-  port: 24667
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
-- name: 🇫🇮 Finland 06
-  type: hysteria2
-  server: 138.124.241.81
-  port: 443
-  udp: true
-  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
-  sni: media.embrofree.org
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
-  type: hysteria
-  server: 62.210.28.175
-  port: 24667
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
 - name: PL hysteria2-2112507642
   type: hysteria2
   server: pl-reserv.alderfield.apruxdomain.xyz
@@ -155,6 +109,28 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
+- name: 🇩🇪 Germany 39
+  type: hysteria2
+  server: 2.27.41.111
+  port: 443
+  udp: true
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: de.alderfield.apruxdomain.xyz
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇩🇪 Germany 41
+  type: hysteria2
+  server: de.alderfield.apruxdomain.xyz
+  port: 443
+  udp: true
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: de.alderfield.apruxdomain.xyz
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -168,12 +144,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -186,12 +160,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -205,12 +177,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -224,12 +194,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -243,12 +211,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -262,12 +228,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -280,12 +244,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: 📲 电报信息
   type: select
   proxies:
@@ -298,12 +260,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -317,12 +277,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -335,12 +293,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -352,12 +308,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -370,12 +324,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -389,12 +341,10 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇩🇪
-  - 0089
-  - 🇫🇮 Finland 06
-  - 086-🇫🇷 FR tls ✂️@GheychiAmoozesh
   - PL hysteria2-2112507642
   - AT hysteria2-2112507554
+  - 🇩🇪 Germany 39
+  - 🇩🇪 Germany 41
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
