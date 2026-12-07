@@ -4,78 +4,276 @@ allow-lan: true
 mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
-proxies: []
+proxies:
+- name: 🇫🇷 France - Paris | 62.210.124.132:24667
+  type: hysteria
+  server: 62.210.124.132
+  port: 24667
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  type: hysteria
+  server: 137.175.82.41
+  port: 20022
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 49
+  type: hysteria
+  server: 137.175.82.42
+  port: 20022
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 20 Mbps
+  down: 20 Mbps
+- name: 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  type: hysteria
+  server: 137.175.82.43
+  port: 20022
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 20 Mbps
+  down: 20 Mbps
+- name: 🇫🇷FR_17|705KB/s|P002-260618
+  type: hysteria
+  server: 163.172.117.163
+  port: 36699
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 57
+  type: hysteria
+  server: 137.175.82.44
+  port: 20022
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
+- name: '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  type: hysteria2
+  server: 84.32.54.215
+  port: 443
+  udp: true
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
+  sni: hy-us-102-154.w-mebel.pro
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  type: hysteria2
+  server: 178.17.58.55
+  port: 443
+  udp: true
+  password: M2NbFywBXjS9Ova8SgqRrQkp
+  sni: de-tg.fastlanehosting.ru
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - 🎯 全球直连
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
-  proxies: []
+  proxies:
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: 🎥 NETFLIX
   type: select
   proxies:
   - 🔰 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: ⛔️ 广告拦截
   type: select
   proxies:
   - 🛑 全球拦截
   - 🎯 全球直连
   - 🔰 节点选择
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: 🚫 运营劫持
   type: select
   proxies:
   - 🛑 全球拦截
   - 🎯 全球直连
   - 🔰 节点选择
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: 🌍 国外媒体
   type: select
   proxies:
   - 🔰 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: 🌏 国内媒体
   type: select
   proxies:
   - 🎯 全球直连
   - 🔰 节点选择
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: 📲 电报信息
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: 🍎 苹果服务
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - 🔰 节点选择
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: 🎯 全球直连
   type: select
   proxies:
   - DIRECT
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: 🛑 全球拦截
   type: select
   proxies:
   - REJECT
   - DIRECT
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 - name: 🐟 漏网之鱼
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
+  - 🇫🇷 France - Paris | 62.210.124.132:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - '0275 | 🇱🇹 Lithuania | [4068ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
