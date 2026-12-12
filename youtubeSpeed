@@ -64,17 +64,56 @@
     ],
     "outbounds": [
         {
+            "tag": "🇪🇪 Estonia 01",
+            "type": "hysteria2",
+            "server": "168.113.142.28",
+            "server_port": 443,
+            "password": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+            "up_mbps": 10,
+            "down_mbps": 100,
+            "tls": {
+                "enabled": true,
+                "server_name": "nl.chick-chirik.com",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ]
+            }
+        },
+        {
+            "tag": "0023",
+            "type": "hysteria",
+            "server": "62.210.28.175",
+            "server_port": 24667,
+            "up_mbps": 11,
+            "down_mbps": 55,
+            "auth_str": "dongtaiwang.com",
+            "tls": {
+                "enabled": true,
+                "server_name": "bing.com",
+                "insecure": true,
+                "alpn": [
+                    "h3"
+                ]
+            }
+        },
+        {
             "tag": "proxy",
             "type": "selector",
             "outbounds": [
                 "auto",
-                "direct"
+                "direct",
+                "🇪🇪 Estonia 01",
+                "0023"
             ]
         },
         {
             "tag": "auto",
             "type": "urltest",
-            "outbounds": [],
+            "outbounds": [
+                "🇪🇪 Estonia 01",
+                "0023"
+            ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "5m",
             "tolerance": 50

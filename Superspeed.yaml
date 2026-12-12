@@ -64,17 +64,94 @@
     ],
     "outbounds": [
         {
+            "tag": "0009",
+            "type": "hysteria",
+            "server": "62.210.70.191",
+            "server_port": 24667,
+            "up_mbps": 11,
+            "down_mbps": 55,
+            "auth_str": "dongtaiwang.com",
+            "tls": {
+                "enabled": true,
+                "server_name": "bing.com",
+                "insecure": true,
+                "alpn": [
+                    "h3"
+                ]
+            }
+        },
+        {
+            "tag": "0023",
+            "type": "hysteria",
+            "server": "62.210.28.175",
+            "server_port": 24667,
+            "up_mbps": 11,
+            "down_mbps": 55,
+            "auth_str": "dongtaiwang.com",
+            "tls": {
+                "enabled": true,
+                "server_name": "bing.com",
+                "insecure": true,
+                "alpn": [
+                    "h3"
+                ]
+            }
+        },
+        {
+            "tag": "0074",
+            "type": "hysteria2",
+            "server": "de-tg.fastlanehosting.ru",
+            "server_port": 443,
+            "password": "M2NbFywBXjS9Ova8SgqRrQkp",
+            "up_mbps": 10,
+            "down_mbps": 100,
+            "tls": {
+                "enabled": true,
+                "server_name": "de-tg.fastlanehosting.ru",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ]
+            }
+        },
+        {
+            "tag": "0141",
+            "type": "hysteria2",
+            "server": "178.17.58.55",
+            "server_port": 443,
+            "password": "M2NbFywBXjS9Ova8SgqRrQkp",
+            "up_mbps": 10,
+            "down_mbps": 100,
+            "tls": {
+                "enabled": true,
+                "server_name": "de-tg.fastlanehosting.ru",
+                "insecure": false,
+                "alpn": [
+                    "h3"
+                ]
+            }
+        },
+        {
             "tag": "proxy",
             "type": "selector",
             "outbounds": [
                 "auto",
-                "direct"
+                "direct",
+                "0074",
+                "0141",
+                "0023",
+                "0009"
             ]
         },
         {
             "tag": "auto",
             "type": "urltest",
-            "outbounds": [],
+            "outbounds": [
+                "0074",
+                "0141",
+                "0023",
+                "0009"
+            ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "5m",
             "tolerance": 50
