@@ -5,17 +5,90 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 🇪🇪 Estonia 01
+- name: '🇩🇪 德国 | DEU #6'
   type: hysteria2
-  server: 168.113.142.28
+  server: starlink-fde3.251313.xyz
   port: 443
   udp: true
-  password: fe46a700-2331-4940-9b05-21c9d5ae87b1
-  sni: nl.chick-chirik.com
+  password: fozIZtH5Plx3_baKO2REFvHq
+  sni: www.cloudflare.com
+  skip-cert-verify: true
   alpn:
   - h3
   up: 10 Mbps
   down: 100 Mbps
+- name: 🇳🇱 Netherlands 14
+  type: hysteria2
+  server: 31.58.118.183
+  port: 443
+  udp: true
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: tISusjtp_hysteria2
+  type: hysteria2
+  server: starlink-fjp4.1card.cc
+  port: 443
+  udp: true
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: s5i8akuL_hysteria2
+  type: hysteria2
+  server: starlink-fjp3.1card.cc
+  port: 443
+  udp: true
+  password: H0HtGAr01NqMADjEdV3NZg0k
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: '🇯🇵 日本 | JPN #2 2'
+  type: hysteria2
+  server: starlink-fjp2.1card.cc
+  port: 443
+  udp: true
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: '🇯🇵 日本 | JPN #6'
+  type: hysteria2
+  server: starlink-fjp5.1card.cc
+  port: 443
+  udp: true
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 0009
+  type: hysteria
+  server: 62.210.70.191
+  port: 24667
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
 - name: '0023'
   type: hysteria
   server: 62.210.28.175
@@ -28,103 +101,256 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
+- name: 4Mohsen-1e42fbdb01
+  type: hysteria2
+  server: starlink-fit1.251313.xyz
+  port: 443
+  udp: true
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: dy6SRfJ8_hysteria2
+  type: hysteria2
+  server: starlink-fch.251313.xyz
+  port: 443
+  udp: true
+  password: CG-LPMl3zidAEVb2mib0SPkW
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 𔒰‎ ＳＥＧＡＲＯ 4
+  type: hysteria2
+  server: starlink-fus8.6send.com
+  port: 443
+  udp: true
+  password: n1COk2K1Imo1pf3rIGqxPl7R
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - 🎯 全球直连
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: 🎥 NETFLIX
   type: select
   proxies:
   - 🔰 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: ⛔️ 广告拦截
   type: select
   proxies:
   - 🛑 全球拦截
   - 🎯 全球直连
   - 🔰 节点选择
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: 🚫 运营劫持
   type: select
   proxies:
   - 🛑 全球拦截
   - 🎯 全球直连
   - 🔰 节点选择
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: 🌍 国外媒体
   type: select
   proxies:
   - 🔰 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: 🌏 国内媒体
   type: select
   proxies:
   - 🎯 全球直连
   - 🔰 节点选择
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: 📲 电报信息
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: 🍎 苹果服务
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - 🔰 节点选择
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: 🎯 全球直连
   type: select
   proxies:
   - DIRECT
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: 🛑 全球拦截
   type: select
   proxies:
   - REJECT
   - DIRECT
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 - name: 🐟 漏网之鱼
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
-  - 🇪🇪 Estonia 01
+  - '🇩🇪 德国 | DEU #6'
+  - 🇳🇱 Netherlands 14
+  - tISusjtp_hysteria2
+  - s5i8akuL_hysteria2
+  - '🇯🇵 日本 | JPN #2 2'
+  - '🇯🇵 日本 | JPN #6'
+  - 0009
   - '0023'
+  - 4Mohsen-1e42fbdb01
+  - dy6SRfJ8_hysteria2
+  - 𔒰‎ ＳＥＧＡＲＯ 4
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
