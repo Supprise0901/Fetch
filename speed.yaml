@@ -5,10 +5,32 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 0009
+- name: 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  type: hysteria2
+  server: 178.17.58.55
+  port: 443
+  udp: true
+  password: M2NbFywBXjS9Ova8SgqRrQkp
+  sni: de-tg.fastlanehosting.ru
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  type: hysteria2
+  server: de-tg.fastlanehosting.ru
+  port: 443
+  udp: true
+  password: M2NbFywBXjS9Ova8SgqRrQkp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇺🇸 United States - San Jose | 137.175.82.41:20022
   type: hysteria
-  server: 62.210.70.191
-  port: 24667
+  server: 137.175.82.41
+  port: 20022
   udp: true
   auth-str: dongtaiwang.com
   sni: bing.com
@@ -17,7 +39,30 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: '0023'
+- name: 🇫🇷 France - Paris | 62.210.70.191:24667
+  type: hysteria
+  server: 62.210.70.191
+  port: 24667
+  udp: true
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 50 Mbps
+- name: 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  type: hysteria
+  server: 137.175.82.43
+  port: 20022
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 20 Mbps
+  down: 20 Mbps
+- name: 🇫🇷 France - Paris | 62.210.28.175:24667
   type: hysteria
   server: 62.210.28.175
   port: 24667
@@ -29,65 +74,79 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: '0074'
-  type: hysteria2
-  server: de-tg.fastlanehosting.ru
-  port: 443
+- name: 🇫🇷FR_17|705KB/s|P002-260618
+  type: hysteria
+  server: 163.172.117.163
+  port: 36699
   udp: true
-  password: M2NbFywBXjS9Ova8SgqRrQkp
-  sni: de-tg.fastlanehosting.ru
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: '0141'
-  type: hysteria2
-  server: 178.17.58.55
-  port: 443
-  udp: true
-  password: M2NbFywBXjS9Ova8SgqRrQkp
-  sni: de-tg.fastlanehosting.ru
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇳🇱 Netherlands 14
-  type: hysteria2
-  server: 31.58.118.183
-  port: 443
-  udp: true
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: dc1.evilnet.lat
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇺🇸 United States 17
-  type: hysteria2
-  server: 179.254.94.184
-  port: 8443
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 57
+  type: hysteria
+  server: 137.175.82.44
+  port: 20022
   udp: true
-  password: 0b396097d052915ef304b40d2bda6a2d
-  sni: www.bing.com
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇩🇪 Germany 09
-  type: hysteria2
-  server: 128.254.186.113
-  port: 13337
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 49
+  type: hysteria
+  server: 137.175.82.42
+  port: 20022
   udp: true
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
+  auth-str: dongtaiwang.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇩🇪 Germany 11
+  up: 20 Mbps
+  down: 20 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 54 2
+  type: hysteria
+  server: 38.6.222.131
+  port: 11008
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 53
+  type: hysteria
+  server: 198.200.57.142
+  port: 22335
+  udp: true
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 55
+  type: hysteria
+  server: 38.6.222.132
+  port: 11008
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 🇩🇪 Germany 04
   type: hysteria2
   server: 188.225.38.181
   port: 443
@@ -99,7 +158,7 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 🇩🇪 Germany 12
+- name: 🇩🇪 Germany 05
   type: hysteria2
   server: 188.225.39.176
   port: 443
@@ -111,194 +170,333 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
+- name: 🇩🇪 Germany 06
+  type: hysteria2
+  server: 188.225.83.219
+  port: 443
+  udp: true
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  sni: www.godotengine.org
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇩🇪 Germany 14
+  type: hysteria2
+  server: 128.254.186.113
+  port: 13337
+  udp: true
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇳🇱 Netherlands 08
+  type: hysteria2
+  server: 31.58.118.183
+  port: 443
+  udp: true
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - 🎯 全球直连
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: 🎥 NETFLIX
   type: select
   proxies:
   - 🔰 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: ⛔️ 广告拦截
   type: select
   proxies:
   - 🛑 全球拦截
   - 🎯 全球直连
   - 🔰 节点选择
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: 🚫 运营劫持
   type: select
   proxies:
   - 🛑 全球拦截
   - 🎯 全球直连
   - 🔰 节点选择
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: 🌍 国外媒体
   type: select
   proxies:
   - 🔰 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: 🌏 国内媒体
   type: select
   proxies:
   - 🎯 全球直连
   - 🔰 节点选择
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: 📲 电报信息
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: 🍎 苹果服务
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - 🔰 节点选择
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: 🎯 全球直连
   type: select
   proxies:
   - DIRECT
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: 🛑 全球拦截
   type: select
   proxies:
   - REJECT
   - DIRECT
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 - name: 🐟 漏网之鱼
   type: select
   proxies:
   - 🔰 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
-  - 0009
-  - '0023'
-  - '0074'
-  - '0141'
-  - 🇳🇱 Netherlands 14
-  - 🇺🇸 United States 17
-  - 🇩🇪 Germany 09
-  - 🇩🇪 Germany 11
-  - 🇩🇪 Germany 12
+  - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
+  - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
+  - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
+  - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
+  - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
+  - 🇩🇪 Germany 04
+  - 🇩🇪 Germany 05
+  - 🇩🇪 Germany 06
+  - 🇩🇪 Germany 14
+  - 🇳🇱 Netherlands 08
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
