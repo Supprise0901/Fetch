@@ -50,18 +50,6 @@ proxies:
   - h3
   up: 10 Mbps
   down: 50 Mbps
-- name: 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  type: hysteria
-  server: 137.175.82.43
-  port: 20022
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 20 Mbps
-  down: 20 Mbps
 - name: 🇫🇷 France - Paris | 62.210.28.175:24667
   type: hysteria
   server: 62.210.28.175
@@ -134,6 +122,18 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 55
+  type: hysteria
+  server: 38.6.222.132
+  port: 11008
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
 - name: 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
   type: hysteria2
   server: 84.75.64.219
@@ -147,56 +147,6 @@ proxies:
   down: 100 Mbps
   obfs: salamander
   obfs-password: HkvxUCLfKAbawsbNWtSP
-- name: Sword-saint69 193
-  type: hysteria2
-  server: 129.146.93.145
-  port: 443
-  udp: true
-  password: 2621ab20b7e37eedec887eb440063566
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: Sword-saint69 219
-  type: hysteria2
-  server: 45.67.136.51
-  port: 27002
-  udp: true
-  password: 7FAvVWumTI1Uzoc-eRgqgBYpuKUfHbeS
-  sni: udp.happ-zeissvpn.online
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-  obfs: salamander
-  obfs-password: DvfLil8590A18A4I2pf0_wpU
-- name: Sword-saint69 220
-  type: hysteria2
-  server: 45.67.136.51
-  port: 27004
-  udp: true
-  password: 7FAvVWumTI1Uzoc-eRgqgBYpuKUfHbeS
-  sni: udp.happ-zeissvpn.online
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-  obfs: salamander
-  obfs-password: DvfLil8590A18A4I2pf0_wpU
-- name: Sword-saint69 221
-  type: hysteria2
-  server: 129.153.202.120
-  port: 443
-  udp: true
-  password: 7afc60e328294e377a62701d4678e4d0
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -207,18 +157,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -228,18 +174,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -250,18 +192,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -272,18 +210,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -294,18 +228,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -316,18 +246,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -337,18 +263,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: 📲 电报信息
   type: select
   proxies:
@@ -358,18 +280,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -380,18 +298,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -401,18 +315,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -421,18 +331,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -442,18 +348,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -464,18 +366,14 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
+  - 🇺🇸 机场推荐:dafei.de 美国 55
   - 🔒Pr0xySh4rk🦈[HYSTERIA2][22][🇩🇪][3.7Mbps][526ms]
-  - Sword-saint69 193
-  - Sword-saint69 219
-  - Sword-saint69 220
-  - Sword-saint69 221
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
