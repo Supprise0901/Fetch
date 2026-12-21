@@ -180,6 +180,30 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
+- name: 🇺🇸 United States 02
+  type: hysteria2
+  server: 129.153.220.80
+  port: 443
+  udp: true
+  password: a1af96a453698e684a4837a5112cb1b2
+  sni: www.bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: '@Ariston_ch-356ms'
+  type: hysteria2
+  server: 132.145.137.155
+  port: 51000
+  udp: true
+  password: fa7b6d8d-ace2-4721-ada4-520dec6d21b4
+  sni: cn.cremedelamer.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -201,6 +225,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -221,6 +247,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -242,6 +270,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -263,6 +293,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -284,6 +316,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -305,6 +339,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -325,6 +361,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: 📲 电报信息
   type: select
   proxies:
@@ -345,6 +383,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -366,6 +406,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -386,6 +428,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -405,6 +449,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -425,6 +471,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -446,6 +494,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
+  - 🇺🇸 United States 02
+  - '@Ariston_ch-356ms'
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
