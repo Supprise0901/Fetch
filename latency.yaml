@@ -180,18 +180,6 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
-- name: '@Ariston_ch-356ms'
-  type: hysteria2
-  server: 132.145.137.155
-  port: 51000
-  udp: true
-  password: fa7b6d8d-ace2-4721-ada4-520dec6d21b4
-  sni: cn.cremedelamer.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
 - name: '0040'
   type: hysteria
   server: 204.202.24.22
@@ -203,6 +191,17 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
+- name: Sword-saint69 51
+  type: hysteria2
+  server: 144.31.174.180
+  port: 8443
+  udp: true
+  password: d5e2df6a-c586-4395-ad29-6c7ccb80cb49
+  sni: speedtestmark.com
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -224,8 +223,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -246,8 +245,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -269,8 +268,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -292,8 +291,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -315,8 +314,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -338,8 +337,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -360,8 +359,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: 📲 电报信息
   type: select
   proxies:
@@ -382,8 +381,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -405,8 +404,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -427,8 +426,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -448,8 +447,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -470,8 +469,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -493,8 +492,8 @@ proxy-groups:
   - '0001'
   - 0059
   - '0043'
-  - '@Ariston_ch-356ms'
   - '0040'
+  - Sword-saint69 51
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
