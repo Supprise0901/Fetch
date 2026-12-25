@@ -27,18 +27,6 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 🇺🇸 United States - San Jose | 137.175.82.41:20022
-  type: hysteria
-  server: 137.175.82.41
-  port: 20022
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
 - name: 🇫🇷 France - Paris | 62.210.70.191:24667
   type: hysteria
   server: 62.210.70.191
@@ -50,6 +38,18 @@ proxies:
   - h3
   up: 10 Mbps
   down: 50 Mbps
+- name: 🇫🇷 France - Paris | 62.210.28.175:24667
+  type: hysteria
+  server: 62.210.28.175
+  port: 24667
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
 - name: 🇫🇷FR_17|705KB/s|P002-260618
   type: hysteria
   server: 163.172.117.163
@@ -242,75 +242,6 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
-- name: 🇸🇬 Singapore 11
-  type: hysteria2
-  server: 168.138.161.153
-  port: 16435
-  udp: true
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  sni: zaobasg.890718.xyz
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇸🇬 Singapore 12
-  type: hysteria2
-  server: zaobasg.890718.xyz
-  port: 16435
-  udp: true
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  sni: zaobasg.890718.xyz
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇩🇪 Germany 02
-  type: hysteria2
-  server: 45.132.245.195
-  port: 57733
-  udp: true
-  password: f50c6965-df53-46fb-8015-bb7633af6835
-  sni: qq.edgeo.site
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  type: hysteria2
-  server: 187.54.13.69
-  port: 8443
-  udp: true
-  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
-  sni: se02.static-s3.org
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: Бесплатный 4
-  type: hysteria2
-  server: 103.97.91.17
-  port: 2443
-  udp: true
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: la.freeguard.org
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: Бесплатный 6
-  type: hysteria2
-  server: 117.18.125.227
-  port: 33000
-  udp: true
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  sni: hy0.kipfel.dev
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
 - name: 🇩🇪
   type: hysteria2
   server: 195.128.101.253
@@ -333,29 +264,6 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  type: hysteria2
-  server: 204.115.18.151
-  port: 8443
-  udp: true
-  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
-  sni: hk01.static-s3.org
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇺🇸 机场推荐:dafei.de 美国 69
-  type: hysteria
-  server: 38.174.184.194
-  port: 20022
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 20 Mbps
-  down: 20 Mbps
 - name: 🇺🇸 США | [KP]
   type: hysteria2
   server: 23.82.99.162
@@ -378,13 +286,14 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 🇺🇸 США | [KP] 3
+- name: 🇫🇮 Finland, Helsinki | [BL]
   type: hysteria2
-  server: 209.50.228.248
-  port: 2443
+  server: 157.180.7.55
+  port: 25285
   udp: true
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: ma2.freeguard.org
+  password: 5ce9b619-d6bb-4681-88cf-7df615bf0c1e
+  sni: www.bing.com
+  skip-cert-verify: true
   alpn:
   - h3
   up: 10 Mbps
@@ -397,8 +306,8 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -415,19 +324,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -435,8 +336,8 @@ proxy-groups:
   proxies:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -453,19 +354,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -474,8 +367,8 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -492,19 +385,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -513,8 +398,8 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -531,19 +416,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -552,8 +429,8 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -570,19 +447,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -591,8 +460,8 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -609,19 +478,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -629,8 +490,8 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -647,19 +508,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: 📲 电报信息
   type: select
   proxies:
@@ -667,8 +520,8 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -685,19 +538,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -706,8 +551,8 @@ proxy-groups:
   - ♻️ 自动选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -724,19 +569,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -744,8 +581,8 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -762,27 +599,19 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: 🎯 全球直连
   type: select
   proxies:
   - DIRECT
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -799,19 +628,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -819,8 +640,8 @@ proxy-groups:
   - DIRECT
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -837,19 +658,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -858,8 +671,8 @@ proxy-groups:
   - ♻️ 自动选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
+  - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
@@ -876,19 +689,11 @@ proxy-groups:
   - hysteria2-2216681178
   - 🇳🇱 Netherlands 05
   - 🇺🇸 机场推荐:dafei.de 美国 50
-  - 🇸🇬 Singapore 11
-  - 🇸🇬 Singapore 12
-  - 🇩🇪 Germany 02
-  - BIN ✓ verified 24.12 02:11 UTC · HY2 3
-  - Бесплатный 4
-  - Бесплатный 6
   - 🇩🇪
   - Бесплатный 15
-  - 🇭🇰HK_3|563KB/s|M003-260806 [0bab0da0e289]
-  - 🇺🇸 机场推荐:dafei.de 美国 69
   - 🇺🇸 США | [KP]
   - 🇺🇸 США | [KP] 2
-  - 🇺🇸 США | [KP] 3
+  - 🇫🇮 Finland, Helsinki | [BL]
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
