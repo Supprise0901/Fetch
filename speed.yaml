@@ -27,18 +27,6 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 🇺🇸 United States - San Jose | 137.175.82.41:20022
-  type: hysteria
-  server: 137.175.82.41
-  port: 20022
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
 - name: 🇫🇷 France - Paris | 62.210.70.191:24667
   type: hysteria
   server: 62.210.70.191
@@ -98,18 +86,6 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇺🇸 机场推荐:dafei.de 美国 49
-  type: hysteria
-  server: 137.175.82.42
-  port: 20022
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 20 Mbps
-  down: 20 Mbps
 - name: 🇺🇸 机场推荐:dafei.de 美国 54 2
   type: hysteria
   server: 38.6.222.131
@@ -180,17 +156,6 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
-- name: '0040'
-  type: hysteria
-  server: 204.202.24.22
-  port: 35678
-  udp: true
-  auth-str: dongtaiwang.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 20 Mbps
-  down: 20 Mbps
 - name: '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   type: hysteria2
   server: 172.233.38.91
@@ -205,30 +170,18 @@ proxies:
   down: 100 Mbps
   obfs: salamander
   obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-- name: 🇺🇸US_2133|578KB/s|R002-260618
-  type: hysteria
-  server: 137.175.82.44
-  port: 25673
+- name: 🇩🇪 Germany 02
+  type: hysteria2
+  server: 45.132.245.195
+  port: 57733
   udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
+  password: f50c6965-df53-46fb-8015-bb7633af6835
+  sni: qq.edgeo.site
   skip-cert-verify: true
   alpn:
   - h3
-  up: 11 Mbps
-  down: 55 Mbps
-- name: 🇺🇸 机场推荐:dafei.de 美国 69
-  type: hysteria
-  server: 38.174.184.194
-  port: 20022
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 20 Mbps
-  down: 20 Mbps
+  up: 10 Mbps
+  down: 100 Mbps
 - name: 🇺🇸 机场推荐:dafei.de 美国 39
   type: hysteria
   server: 204.202.24.21
@@ -241,13 +194,57 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
-- name: hysteria2-2219622592
+- name: 🇩🇪 Germany 03
   type: hysteria2
-  server: 107.149.185.105
-  port: 8443
+  server: 195.128.101.253
+  port: 2443
   udp: true
-  password: YAzkouyV0NDkUEt0sZL0qQ
-  sni: maps.google.com
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: ka2.freeguard.org
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  type: hysteria
+  server: 137.175.82.41
+  port: 25672
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
+- name: LTE/5G
+  type: hysteria2
+  server: 46.8.210.180
+  port: 44445
+  udp: true
+  password: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  sni: althys.superbuba.top
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  type: hysteria2
+  server: 45.89.105.8
+  port: 443
+  udp: true
+  password: cdd21509-9f2a-4835-a40f-448d2b4f1db7
+  sni: at-256-iiiy.tunel-to-russia.site
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: SE 🇸🇪 | @Raydikalx | 5E629D
+  type: hysteria2
+  server: bgp2.abyssvpn.com
+  port: 31152
+  udp: true
+  password: 0768f4c8-8aaa-4f69-aff7-dcc462b93320
   skip-cert-verify: true
   alpn:
   - h3
@@ -261,25 +258,25 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -287,25 +284,25 @@ proxy-groups:
   proxies:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -314,25 +311,25 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -341,25 +338,25 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -368,25 +365,25 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -395,25 +392,25 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -421,25 +418,25 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: 📲 电报信息
   type: select
   proxies:
@@ -447,25 +444,25 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -474,25 +471,25 @@ proxy-groups:
   - ♻️ 自动选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -500,50 +497,50 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: 🎯 全球直连
   type: select
   proxies:
   - DIRECT
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -551,25 +548,25 @@ proxy-groups:
   - DIRECT
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -578,25 +575,25 @@ proxy-groups:
   - ♻️ 自动选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
-  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
-  - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
   - '0043'
-  - '0040'
   - '0053 | 🇳🇱 Netherlands | [1025ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇺🇸US_2133|578KB/s|R002-260618
-  - 🇺🇸 机场推荐:dafei.de 美国 69
+  - 🇩🇪 Germany 02
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - hysteria2-2219622592
+  - 🇩🇪 Germany 03
+  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - LTE/5G
+  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SE 🇸🇪 | @Raydikalx | 5E629D
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
