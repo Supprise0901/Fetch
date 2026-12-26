@@ -122,18 +122,6 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇺🇸 机场推荐:dafei.de 美国 53
-  type: hysteria
-  server: 198.200.57.142
-  port: 22335
-  udp: true
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
 - name: 🇺🇸 机场推荐:dafei.de 美国 55
   type: hysteria
   server: 38.6.222.132
@@ -325,32 +313,44 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
-- name: LTE/5G
-  type: hysteria2
-  server: 46.8.210.180
-  port: 44445
-  udp: true
-  password: 7914b0c4-dbef-437c-8034-13f45ea204ea
-  sni: althys.superbuba.top
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  type: hysteria2
-  server: 45.89.105.8
-  port: 443
-  udp: true
-  password: cdd21509-9f2a-4835-a40f-448d2b4f1db7
-  sni: at-256-iiiy.tunel-to-russia.site
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
 - name: SE 🇸🇪 | @Raydikalx | 5E629D
   type: hysteria2
   server: bgp2.abyssvpn.com
   port: 31152
+  udp: true
+  password: 0768f4c8-8aaa-4f69-aff7-dcc462b93320
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  type: hysteria
+  server: 204.202.24.22
+  port: 35678
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: www.bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 20 Mbps
+  down: 20 Mbps
+- name: '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  type: hysteria2
+  server: 91.211.27.217
+  port: 58509
+  udp: true
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: SG 🇸🇬 | @Raydikalx | 3D0DE6
+  type: hysteria2
+  server: bgp3.abyssvpn.com
+  port: 31151
   udp: true
   password: 0768f4c8-8aaa-4f69-aff7-dcc462b93320
   skip-cert-verify: true
@@ -374,7 +374,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -391,9 +390,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -409,7 +409,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -426,9 +425,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -445,7 +445,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -462,9 +461,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -481,7 +481,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -498,9 +497,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -517,7 +517,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -534,9 +533,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -553,7 +553,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -570,9 +569,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -588,7 +588,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -605,9 +604,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: 📲 电报信息
   type: select
   proxies:
@@ -623,7 +623,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -640,9 +639,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -659,7 +659,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -676,9 +675,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -694,7 +694,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -711,9 +710,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -728,7 +728,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -745,9 +744,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -763,7 +763,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -780,9 +779,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -799,7 +799,6 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
-  - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - 0059
@@ -816,9 +815,10 @@ proxy-groups:
   - 058-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - LTE/5G
-  - '0027 | 🇦🇹 Austria | [252ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SE 🇸🇪 | @Raydikalx | 5E629D
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - SG 🇸🇬 | @Raydikalx | 3D0DE6
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
