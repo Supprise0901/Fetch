@@ -86,6 +86,18 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 57
+  type: hysteria
+  server: 137.175.82.44
+  port: 20022
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
 - name: 🇺🇸 机场推荐:dafei.de 美国 49
   type: hysteria
   server: 137.175.82.42
@@ -98,6 +110,18 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 54 2
+  type: hysteria
+  server: 38.6.222.131
+  port: 11008
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
 - name: 🇺🇸 机场推荐:dafei.de 美国 53
   type: hysteria
   server: 198.200.57.142
@@ -297,6 +321,75 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
+- name: 🇯🇵 Japan, Shibuya City | [BL]
+  type: hysteria2
+  server: 45.88.176.116
+  port: 40448
+  udp: true
+  password: 3b798d23-09bc-4f07-8029-9aa7aca6adf7
+  sni: nl.originpull.com
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: hysteria2-1883392098
+  type: hysteria2
+  server: bgp3.abyssvpn.com
+  port: 31158
+  udp: true
+  password: 0768f4c8-8aaa-4f69-aff7-dcc462b93320
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: hysteria2-1883392233
+  type: hysteria2
+  server: bgp2.abyssvpn.com
+  port: 31159
+  udp: true
+  password: 0768f4c8-8aaa-4f69-aff7-dcc462b93320
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇺🇸US_29|1.2MB/s
+  type: hysteria
+  server: 204.202.24.22
+  port: 35678
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: www.bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 20 Mbps
+  down: 20 Mbps
+- name: 🇺🇸US_31|1.2MB/s
+  type: hysteria
+  server: 204.202.24.20
+  port: 35678
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: www.bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 100 Mbps
+  down: 100 Mbps
+- name: '@Ariston_ch-600ms'
+  type: hysteria2
+  server: 103.73.67.112
+  port: 8402
+  udp: true
+  password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
+  sni: 103.73.67.112
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -310,7 +403,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -328,6 +423,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -340,7 +441,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -358,6 +461,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -371,7 +480,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -389,6 +500,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -402,7 +519,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -420,6 +539,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -433,7 +558,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -451,6 +578,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -464,7 +597,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -482,6 +617,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -494,7 +635,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -512,6 +655,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: 📲 电报信息
   type: select
   proxies:
@@ -524,7 +673,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -542,6 +693,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -555,7 +712,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -573,6 +732,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -585,7 +750,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -603,6 +770,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -614,7 +787,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -632,6 +807,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -644,7 +825,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -662,6 +845,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -675,7 +864,9 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -693,6 +884,12 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 5E629D
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - SG 🇸🇬 | @Raydikalx | 3D0DE6
+  - 🇯🇵 Japan, Shibuya City | [BL]
+  - hysteria2-1883392098
+  - hysteria2-1883392233
+  - 🇺🇸US_29|1.2MB/s
+  - 🇺🇸US_31|1.2MB/s
+  - '@Ariston_ch-600ms'
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
