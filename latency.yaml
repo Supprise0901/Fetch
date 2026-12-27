@@ -299,17 +299,6 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 🇯🇵 Japan, Shibuya City | [BL]
-  type: hysteria2
-  server: 45.88.176.116
-  port: 40448
-  udp: true
-  password: 3b798d23-09bc-4f07-8029-9aa7aca6adf7
-  sni: nl.originpull.com
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
 - name: 🇺🇸US_29|1.2MB/s
   type: hysteria
   server: 204.202.24.22
@@ -334,9 +323,31 @@ proxies:
   - h3
   up: 100 Mbps
   down: 100 Mbps
-- name: 🇺🇸 United States 17
+- name: 🇯🇵 Japan 09
   type: hysteria2
-  server: bgp4.abyssvpn.com
+  server: bgp3.abyssvpn.com
+  port: 31158
+  udp: true
+  password: 0768f4c8-8aaa-4f69-aff7-dcc462b93320
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇺🇸 United States 13
+  type: hysteria2
+  server: bgp2.abyssvpn.com
+  port: 31152
+  udp: true
+  password: 0768f4c8-8aaa-4f69-aff7-dcc462b93320
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇺🇸 United States 14
+  type: hysteria2
+  server: bgp3.abyssvpn.com
   port: 31151
   udp: true
   password: 0768f4c8-8aaa-4f69-aff7-dcc462b93320
@@ -345,28 +356,42 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: '@happ_tmn 2'
+- name: 🇸🇪 Sweden 01
   type: hysteria2
-  server: zaobasg.890718.xyz
-  port: 16435
+  server: bgp2.abyssvpn.com
+  port: 31172
   udp: true
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  sni: zaobasg.890718.xyz
+  password: 0768f4c8-8aaa-4f69-aff7-dcc462b93320
+  skip-cert-verify: true
   alpn:
   - h3
   up: 10 Mbps
   down: 100 Mbps
-- name: 🇸🇬 @happ_tmn
+- name: 🇮🇳 India 01
   type: hysteria2
-  server: 168.138.161.153
-  port: 16435
+  server: bgp2.abyssvpn.com
+  port: 31159
   udp: true
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  sni: zaobasg.890718.xyz
+  password: 0768f4c8-8aaa-4f69-aff7-dcc462b93320
+  skip-cert-verify: true
   alpn:
   - h3
   up: 10 Mbps
   down: 100 Mbps
+- name: '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  type: hysteria2
+  server: 172.235.164.147
+  port: 47751
+  udp: true
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -398,12 +423,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -434,12 +461,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -471,12 +500,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -508,12 +539,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -545,12 +578,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -582,12 +617,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -618,12 +655,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: 📲 电报信息
   type: select
   proxies:
@@ -654,12 +693,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -691,12 +732,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -727,12 +770,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -762,12 +807,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -798,12 +845,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -835,12 +884,14 @@ proxy-groups:
   - 059-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 060-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  - 🇯🇵 Japan, Shibuya City | [BL]
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
-  - 🇺🇸 United States 17
-  - '@happ_tmn 2'
-  - 🇸🇬 @happ_tmn
+  - 🇯🇵 Japan 09
+  - 🇺🇸 United States 13
+  - 🇺🇸 United States 14
+  - 🇸🇪 Sweden 01
+  - 🇮🇳 India 01
+  - '0033 | 🇳🇱 Netherlands | [236ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
