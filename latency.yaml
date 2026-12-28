@@ -27,6 +27,18 @@ proxies:
   - h3
   up: 10 Mbps
   down: 100 Mbps
+- name: 🇺🇸 United States - San Jose | 137.175.82.41:20022
+  type: hysteria
+  server: 137.175.82.41
+  port: 20022
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
 - name: 🇫🇷 France - Paris | 62.210.70.191:24667
   type: hysteria
   server: 62.210.70.191
@@ -254,31 +266,6 @@ proxies:
   down: 100 Mbps
   obfs: salamander
   obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-- name: Jetpac-Hy-ChiyodaCity-2712
-  type: hysteria2
-  server: 107.149.185.105
-  port: 8443
-  udp: true
-  password: YAzkouyV0NDkUEt0sZL0qQ
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-- name: Sword-saint69 207
-  type: hysteria2
-  server: 54.37.0.23
-  port: 443
-  udp: true
-  password: iXD-R_FlBQwyaEt5UbLcQJuprYgaF0-S
-  sni: find.exclusivevip.fun
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-  obfs: salamander
-  obfs-password: _I0mrdBH9VQb0hTr70Hcr16A
 - name: 🇺🇸US_28|1.7MB/s
   type: hysteria
   server: 137.175.82.41
@@ -327,6 +314,42 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
+- name: '@Ariston_ch-253ms'
+  type: hysteria2
+  server: vpn-us-004.fastervpn.world
+  port: 443
+  udp: true
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-us-004.fastervpn.world
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: Sword-saint69 105
+  type: hysteria2
+  server: 172.245.247.44
+  port: 443
+  udp: true
+  password: IanHy2SecPassword2026
+  sni: 3xui.294050.xyz
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+- name: Sword-saint69 247
+  type: hysteria2
+  server: 82.41.188.213
+  port: 26023
+  udp: true
+  password: ytH68qMBjuAqCoht
+  sni: us17.h1cloud.asia
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -335,6 +358,7 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -354,12 +378,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -367,6 +392,7 @@ proxy-groups:
   proxies:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -386,12 +412,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -400,6 +427,7 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -419,12 +447,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -433,6 +462,7 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -452,12 +482,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -466,6 +497,7 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -485,12 +517,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -499,6 +532,7 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -518,12 +552,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -531,6 +566,7 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -550,12 +586,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: 📲 电报信息
   type: select
   proxies:
@@ -563,6 +600,7 @@ proxy-groups:
   - 🎯 全球直连
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -582,12 +620,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -596,6 +635,7 @@ proxy-groups:
   - ♻️ 自动选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -615,12 +655,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -628,6 +669,7 @@ proxy-groups:
   - 🔰 节点选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -647,18 +689,20 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: 🎯 全球直连
   type: select
   proxies:
   - DIRECT
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -678,12 +722,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -691,6 +736,7 @@ proxy-groups:
   - DIRECT
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -710,12 +756,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -724,6 +771,7 @@ proxy-groups:
   - ♻️ 自动选择
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
+  - 🇺🇸 United States - San Jose | 137.175.82.41:20022
   - 🇫🇷 France - Paris | 62.210.70.191:24667
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
@@ -743,12 +791,13 @@ proxy-groups:
   - 🇺🇸US_29|1.2MB/s
   - 🇺🇸US_31|1.2MB/s
   - 🇳🇱 Netherlands 16
-  - Jetpac-Hy-ChiyodaCity-2712
-  - Sword-saint69 207
   - 🇺🇸US_28|1.7MB/s
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '@Ariston_ch-253ms'
+  - Sword-saint69 105
+  - Sword-saint69 247
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
