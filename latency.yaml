@@ -110,6 +110,18 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 54 2
+  type: hysteria
+  server: 38.6.222.131
+  port: 11008
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
 - name: 🇺🇸 机场推荐:dafei.de 美国 53
   type: hysteria
   server: 198.200.57.142
@@ -264,19 +276,39 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
-  type: hysteria2
-  server: 79.98.37.253
-  port: 8443
+- name: 🇺🇸US_2|1.2MB/s
+  type: hysteria
+  server: 204.202.24.20
+  port: 35678
   udp: true
-  password: ae35dcfe-cc95-4f17-bcf6-e402a36fc3af
-  sni: vpn-rating.space
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
   alpn:
   - h3
-  up: 10 Mbps
+  up: 100 Mbps
   down: 100 Mbps
-  obfs: salamander
-  obfs-password: 8be36a5c88bb383fc519239c2bb92bba
+- name: 🇺🇸US_24|1.2MB/s
+  type: hysteria
+  server: 38.174.184.195
+  port: 25674
+  udp: true
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 20 Mbps
+  down: 20 Mbps
+- name: 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
+  type: hysteria
+  server: 38.174.184.194
+  port: 20022
+  udp: true
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 20 Mbps
+  down: 20 Mbps
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -292,6 +324,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -305,7 +338,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -320,6 +355,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -333,7 +369,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -349,6 +387,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -362,7 +401,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -378,6 +419,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -391,7 +433,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -407,6 +451,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -420,7 +465,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -436,6 +483,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -449,7 +497,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -464,6 +514,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -477,7 +528,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: 📲 电报信息
   type: select
   proxies:
@@ -492,6 +545,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -505,7 +559,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -521,6 +577,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -534,7 +591,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -549,6 +608,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -562,7 +622,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -576,6 +638,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -589,7 +652,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -604,6 +669,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -617,7 +683,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -633,6 +701,7 @@ proxy-groups:
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
+  - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
@@ -646,7 +715,9 @@ proxy-groups:
   - 🇺🇸US_30|1.2MB/s
   - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh
-  - '0039 | 🇪🇪 Estonia | [383ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
+  - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
