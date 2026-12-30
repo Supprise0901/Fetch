@@ -38,18 +38,6 @@ proxies:
   - h3
   up: 10 Mbps
   down: 50 Mbps
-- name: 🇺🇸 United States - San Jose | 137.175.82.43:20022
-  type: hysteria
-  server: 137.175.82.43
-  port: 20022
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 20 Mbps
-  down: 20 Mbps
 - name: 🇫🇷 France - Paris | 62.210.28.175:24667
   type: hysteria
   server: 62.210.28.175
@@ -133,18 +121,6 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
-- name: 🇺🇸US_2133|578KB/s|R002-260618
-  type: hysteria
-  server: 137.175.82.44
-  port: 25673
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
 - name: 🇺🇸 机场推荐:dafei.de 美国 39
   type: hysteria
   server: 204.202.24.21
@@ -157,18 +133,6 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
-- name: 048-🇺🇸 US tls ✂️@GheychiAmoozesh
-  type: hysteria
-  server: 137.175.82.41
-  port: 25672
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
 - name: '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   type: hysteria2
   server: 91.211.27.217
@@ -192,30 +156,6 @@ proxies:
   - h3
   up: 20 Mbps
   down: 20 Mbps
-- name: 🇺🇸US_28|1.7MB/s
-  type: hysteria
-  server: 137.175.82.41
-  port: 25671
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
-- name: 054-🇺🇸 US tls ✂️@GheychiAmoozesh
-  type: hysteria
-  server: 137.175.82.41
-  port: 25673
-  udp: true
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: 11 Mbps
-  down: 55 Mbps
 - name: 🇺🇸US_2|1.2MB/s
   type: hysteria
   server: 204.202.24.20
@@ -227,6 +167,17 @@ proxies:
   - h3
   up: 100 Mbps
   down: 100 Mbps
+- name: 🇺🇸US_24|1.2MB/s
+  type: hysteria
+  server: 38.174.184.195
+  port: 25674
+  udp: true
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 20 Mbps
+  down: 20 Mbps
 - name: '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   type: hysteria2
   server: 172.239.240.66
@@ -241,6 +192,34 @@ proxies:
   down: 100 Mbps
   obfs: salamander
   obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+- name: 🇳🇱 Netherlands 25
+  type: hysteria2
+  server: 172.239.238.54
+  port: 47751
+  udp: true
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+- name: 🇮🇹 Italy 01
+  type: hysteria2
+  server: 104.105.95.80
+  port: 52446
+  udp: true
+  password: 28b48446ccb714a831ed40b9dbd845e9
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+  obfs: salamander
+  obfs-password: 38db7215428a2328ac66f512b3782c7d
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -250,7 +229,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -258,15 +236,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -275,7 +252,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -283,15 +259,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -301,7 +276,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -309,15 +283,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -327,7 +300,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -335,15 +307,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -353,7 +324,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -361,15 +331,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -379,7 +348,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -387,15 +355,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -404,7 +371,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -412,15 +378,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: 📲 电报信息
   type: select
   proxies:
@@ -429,7 +394,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -437,15 +401,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -455,7 +418,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -463,15 +425,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -480,7 +441,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -488,15 +448,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -504,7 +463,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -512,15 +470,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -529,7 +486,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -537,15 +493,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -555,7 +510,6 @@ proxy-groups:
   - 🇩🇪 Germany - Frankfurt am Main | 178.17.58.55:443
   - 🇩🇪 Germany - Frankfurt am Main | de-tg.fastlanehosting.ru:443
   - 🇫🇷 France - Paris | 62.210.70.191:24667
-  - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
@@ -563,15 +517,14 @@ proxy-groups:
   - 🇺🇸 机场推荐:dafei.de 美国 55
   - '0001'
   - '0043'
-  - 🇺🇸US_2133|578KB/s|R002-260618
   - 🇺🇸 机场推荐:dafei.de 美国 39
-  - 048-🇺🇸 US tls ✂️@GheychiAmoozesh
   - '0039 | 🇵🇱 Poland | [306ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
   - 🇺🇸US_29|1.2MB/s
-  - 🇺🇸US_28|1.7MB/s
-  - 054-🇺🇸 US tls ✂️@GheychiAmoozesh
   - 🇺🇸US_2|1.2MB/s
+  - 🇺🇸US_24|1.2MB/s
   - '0007 | 🇳🇱 Netherlands | [187ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg'
+  - 🇳🇱 Netherlands 25
+  - 🇮🇹 Italy 01
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
