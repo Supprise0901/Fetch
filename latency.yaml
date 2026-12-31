@@ -86,6 +86,18 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
+- name: 🇺🇸 机场推荐:dafei.de 美国 57
+  type: hysteria
+  server: 137.175.82.44
+  port: 20022
+  udp: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: 11 Mbps
+  down: 55 Mbps
 - name: 🇺🇸 机场推荐:dafei.de 美国 49
   type: hysteria
   server: 137.175.82.42
@@ -308,32 +320,6 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
-- name: '@WallWeb Enzonic 🇫🇷 France Rou...'
-  type: hysteria2
-  server: 51.254.243.107
-  port: 21401
-  udp: true
-  password: frRpTvTxsCwm4vWGz88LMgoe
-  sni: eu1.px.enzonic.com
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-  obfs: salamander
-  obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
-- name: '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  type: hysteria2
-  server: eu1.px.enzonic.com
-  port: 21401
-  udp: true
-  password: frRpTvTxsCwm4vWGz88LMgoe
-  sni: eu1.px.enzonic.com
-  alpn:
-  - h3
-  up: 10 Mbps
-  down: 100 Mbps
-  obfs: salamander
-  obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
 - name: 056-🇺🇸 US tls ✂️@GheychiAmoozesh
   type: hysteria
   server: 137.175.82.42
@@ -345,6 +331,19 @@ proxies:
   - h3
   up: 11 Mbps
   down: 55 Mbps
+- name: '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
+  type: hysteria2
+  server: 38.180.95.5
+  port: 22881
+  udp: true
+  password: 052933f5-18d3-4590-84e0-cb0d2a48d529
+  sni: hk1031yd.luoyun2.com
+  alpn:
+  - h3
+  up: 10 Mbps
+  down: 100 Mbps
+  obfs: salamander
+  obfs-password: w8uG5sRFPzP6Gb3B
 proxy-groups:
 - name: 🔰 节点选择
   type: select
@@ -358,6 +357,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -377,9 +377,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -392,6 +391,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -411,9 +411,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: 🎥 NETFLIX
   type: select
   proxies:
@@ -427,6 +426,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -446,9 +446,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: ⛔️ 广告拦截
   type: select
   proxies:
@@ -462,6 +461,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -481,9 +481,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: 🚫 运营劫持
   type: select
   proxies:
@@ -497,6 +496,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -516,9 +516,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: 🌍 国外媒体
   type: select
   proxies:
@@ -532,6 +531,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -551,9 +551,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: 🌏 国内媒体
   type: select
   proxies:
@@ -566,6 +565,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -585,9 +585,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: 📲 电报信息
   type: select
   proxies:
@@ -600,6 +599,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -619,9 +619,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -635,6 +634,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -654,9 +654,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -669,6 +668,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -688,9 +688,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -702,6 +701,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -721,9 +721,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: 🛑 全球拦截
   type: select
   proxies:
@@ -736,6 +735,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -755,9 +755,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 - name: 🐟 漏网之鱼
   type: select
   proxies:
@@ -771,6 +770,7 @@ proxy-groups:
   - 🇺🇸 United States - San Jose | 137.175.82.43:20022
   - 🇫🇷 France - Paris | 62.210.28.175:24667
   - 🇫🇷FR_17|705KB/s|P002-260618
+  - 🇺🇸 机场推荐:dafei.de 美国 57
   - 🇺🇸 机场推荐:dafei.de 美国 49
   - 🇺🇸 机场推荐:dafei.de 美国 54 2
   - 🇺🇸 机场推荐:dafei.de 美国 53
@@ -790,9 +790,8 @@ proxy-groups:
   - 🇺🇸US_24|1.2MB/s
   - 061-🇺🇸 US tls ✂️@GheychiAmoozesh 2
   - 🇺🇸US_3|753KB/s
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - 056-🇺🇸 US tls ✂️@GheychiAmoozesh
+  - '🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
 rules:
 - DOMAIN-SUFFIX,local,🎯 全球直连
 - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
